@@ -1,0 +1,20 @@
+# Build output and local tooling
+/build/
+/.gradle/
+/.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+.DS_Store
+
+# Private signing material and local secrets
+/signing/
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
